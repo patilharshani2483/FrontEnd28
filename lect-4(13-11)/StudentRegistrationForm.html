@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background: #ffffff;
+      padding: 40px 50px;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+      width: 100%;
+      max-width: 600px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #0d6efd;
+      margin-bottom: 25px;
+      font-size: 28px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: #333;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="date"],
+    input[type="email"],
+    input[type="password"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      margin-bottom: 18px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: all 0.3s ease;
+      background: #f9f9f9;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: #0d6efd;
+      outline: none;
+      box-shadow: 0 0 6px rgba(13, 110, 253, 0.3);
+      background: #fff;
+    }
+
+    .inline-inputs {
+      display: flex;
+      gap: 12px;
+    }
+
+    .checkbox-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-bottom: 18px;
+    }
+
+    .checkbox-group label {
+      font-weight: 500;
+      color: #444;
+    }
+
+    textarea {
+      resize: none;
+      height: 90px;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(135deg, #007bff, #0056d6);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: linear-gradient(135deg, #0056d6, #003d99);
+      transform: translateY(-1px);
+    }
+
+    .form-footer {
+      text-align: center;
+      margin-top: 10px;
+      font-size: 13px;
+      color: #555;
+    }
+
+    @media (max-width: 480px) {
+      .inline-inputs {
+        flex-direction: column;
+      }
+      .container {
+        padding: 30px 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Student Registration Form</h1>
+    <form>
+      <label>Roll No</label>
+      <input type="text" name="rollno" placeholder="Enter Roll No">
+
+      <label>Student Name</label>
+      <div class="inline-inputs">
+        <input type="text" name="fname" placeholder="First Name">
+        <input type="text" name="lname" placeholder="Last Name">
+      </div>
+
+      <label>Father's Name</label>
+      <input type="text" name="father" placeholder="Enter Father's Name">
+
+      <label>Date of Birth</label>
+      <input type="date" name="dob">
+
+      <label>Mobile No</label>
+      <input type="number" name="mobile" placeholder="Enter Mobile Number">
+
+      <label>Email ID</label>
+      <input type="email" name="email" placeholder="Enter Email">
+
+      <label>Password</label>
+      <input type="password" name="password" placeholder="Enter Password">
+
+      <label>Gender</label>
+      <div class="checkbox-group">
+        <label><input type="radio" name="gender" value="Male"> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+      </div>
+
+      <label>Department</label>
+      <div class="checkbox-group">
+        <label><input type="checkbox" name="dept" value="CSE"> CSE</label>
+        <label><input type="checkbox" name="dept" value="IT"> IT</label>
+        <label><input type="checkbox" name="dept" value="ECE"> ECE</label>
+        <label><input type="checkbox" name="dept" value="CIVIL"> CIVIL</label>
+        <label><input type="checkbox" name="dept" value="MECH"> MECH</label>
+      </div>
+
+      <label>Course</label>
+      <select name="course">
+        <option value="">Select Course</option>
+        <option>Java Developer</option>
+        <option>Full Stack Developer</option>
+        <option>Data Science</option>
+        <option>Front End Developer</option>
+      </select>
+
+      <label>City</label>
+      <input type="text" name="city" placeholder="Enter City">
+
+      <label>Address</label>
+      <textarea name="address" placeholder="Enter Address"></textarea>
+
+      <button type="submit" class="btn">Register</button>
+    </form>
+    <div class="form-footer">
+      © 2025 Student Portal | Designed by Harshani
+    </div>
+  </div>
+</body>
+</html>
